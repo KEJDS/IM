@@ -1,0 +1,5 @@
+{
+  "name": "cLMS LMS",
+  "description": "A comprehensive, responsive Learning Management System with role-based dashboards for Admins, Instructors, and Students, featuring course management, announcements, and assignment tracking.",
+  "requestFramePermissions": []
+}
